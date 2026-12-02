@@ -1,6 +1,6 @@
 
 while True:
-    L = [int(input("Digite números inteiros: "))]
+    L = [int(input("Digite números inteiros:"))]
     if  L== []:
         break
 
