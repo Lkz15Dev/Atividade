@@ -17,5 +17,10 @@ for cpf in list(pessoas):
     if pessoas[cpf]["idade"] < 18:
         menores_de_idade[cpf] = pessoas.pop(cpf)
 
-print("Pessoas com 18 anos ou mais:", pessoas)
-print("Pessoas menores de 18 anos:", menores_de_idade)
+for cpf, dados in pessoas.items():
+    print(f"CPF: {cpf} | Nome: {dados['nome']} | Idade: {dados['idade']}")
+    
+for cpf, dados in menores_de_idade.items():
+    print(f"CPF: {cpf} | Nome: {dados['nome']} | Idade: {dados['idade']}")
+# print("Pessoas com 18 anos ou mais:", pessoas)
+# print("Pessoas menores de 18 anos:", menores_de_idade)
