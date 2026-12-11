@@ -23,4 +23,8 @@ for cpf, dados in pessoas.items():
 for cpf, dados in menores_de_idade.items():
     print(f"CPF: {cpf} | Nome: {dados['nome']} | Idade: {dados['idade']}")
 # print("Pessoas com 18 anos ou mais:", pessoas)
+<<<<<<< HEAD
 # print("Pessoas menores de 18 anos:", menores_de_idade)
+=======
+# print("Pessoas menores de 18 anos:", menores_de_idade)
+>>>>>>> f7c0288 (Adicionando novas atividades)
