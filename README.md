@@ -1,3 +1,3 @@
 # Atividade
-Atividades Listas, Dicionários e exercício pratico do quadra entregues
+Atividades Listas, Dicionários, exercício pratica do quadra e funções entregues
 (LK 1°DS)
